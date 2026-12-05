@@ -11,6 +11,8 @@ A personal office of AI bots led by Grok, with a live isometric dashboard and Ho
   - **Marek** — work: calendar, tasks.
   - **Lucie** — mail and Messenger: sorting, draft replies, alerts.
   - **Ondra** — news: daily digests, source monitoring.
+  - **Vojta** — workshop: hardware and IoT (Raspberry Pi, Home Assistant, ESP32, ham radio).
+  - **Bára** — money and classifieds: bank statements, subscriptions, second-hand listings.
 - **Programmer agent** — T3 Code on a Windows PC (Claude and Codex) receives coding tasks from Klára in a fixed format, verifies its own result and records a lesson learned.
 - **Office dashboard** — an isometric office in the browser where bot characters move according to what they are doing right now.
 - **Home Assistant** — bots read home states, send notifications and report anomalies (for example a boiler temperature trend going wrong).
@@ -74,8 +76,9 @@ How work flows:
 
 - **Electricity** — consumption and prices.
 - **Boiler** — temperatures, an alarm when readings deviate from the expected trend, and calibration of the measurement.
+- **Temperature sensors** — custom ESP32-based sensors reporting into Home Assistant; some temperatures are read directly from an IP camera that watches a physical gauge/display.
 - **Presence** — who is at home.
-- **Cameras** — PTZ control via ONVIF.
+- **Cameras** — PTZ control via ONVIF; also used to read some temperatures off a physical display.
 - **Voice alerts** — text-to-speech on a Raspberry Pi.
 
 Bots read states from Home Assistant, send notifications and report anomalies. The boiler alarm watches the trend instead of a single threshold, so it can warn before a real problem appears.
@@ -85,6 +88,8 @@ Bots read states from Home Assistant, send notifications and report anomalies. T
 - **Grok (xAI)** — main assistant and orchestrator.
 - **Claude and Codex in T3 Code** — programmer agent on a Windows PC.
 - **Small local models** — Qwen, Granite via llama.cpp.
+- **ESP32** — custom temperature sensors reporting into Home Assistant.
+- **IP cameras** — PTZ via ONVIF, and reading some temperatures directly off a physical display.
 - **Home Assistant** — home states, automations, notifications.
 - **Dashboard** — plain SVG + CSS + JavaScript, no libraries.
 - **Raspberry Pi** — dashboard kiosk display and TTS voice alerts.
@@ -95,8 +100,8 @@ Bots read states from Home Assistant, send notifications and report anomalies. T
 
 _The live isometric office dashboard: Klára and the specialized bots (Lucie, Marek, Ondra, Vojta, Bára) in one office, each character moving according to what it is doing right now._
 
-- Office dashboard:
-- Lessons board on Raspberry Pi:
+- Office dashboard: see above.
+- Home Assistant dashboard on Raspberry Pi: _screenshot to be added._
 
 ## Lessons learned
 
