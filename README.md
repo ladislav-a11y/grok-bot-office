@@ -91,9 +91,7 @@ Bots read states from Home Assistant, send notifications and report anomalies. T
 
 ## Screenshots
 
-![Office dashboard](screenshots/office-preview-final.png)
-
-_Live isometric office dashboard — each bot character moves according to what it is doing right now._
+_A screenshot of the live office dashboard will be added here._
 
 - Office dashboard:
 - Lessons board on Raspberry Pi:
