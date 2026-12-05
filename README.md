@@ -91,7 +91,9 @@ Bots read states from Home Assistant, send notifications and report anomalies. T
 
 ## Screenshots
 
-_A screenshot of the live office dashboard will be added here._
+![Office dashboard](screenshots/office-preview.png)
+
+_The live isometric office dashboard: Klára and the specialized bots (Lucie, Marek, Ondra, Vojta, Bára) in one office, each character moving according to what it is doing right now._
 
 - Office dashboard:
 - Lessons board on Raspberry Pi:
