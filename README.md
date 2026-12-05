@@ -105,7 +105,7 @@ _The live isometric office dashboard: Klára and the specialized bots (Lucie, Ma
 
 ![Home Assistant dashboard](screenshots/ha-dashboard.png)
 
-_The Home Assistant Overview on the Raspberry Pi ("Welcome HamshackRPI"): favorites, areas and summaries. The outdoor-camera tile is blurred for privacy._
+_The Raspberry Pi kiosk dashboard: a month calendar, local weather and wind, name-days, today's plan and room temperatures. The outdoor-camera tile is blurred for privacy._
 
 ## Lessons learned
 
